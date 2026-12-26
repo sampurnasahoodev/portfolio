@@ -240,7 +240,7 @@ const skills = {
   'Frontend': { 'React.js': 'feat move audit ieee', 'TypeScript': 'feat move', 'Angular': 'move', 'Reusable components': 'move', 'JavaScript (ES6+)': '', 'HTML5': '', 'CSS3': '', 'Tailwind CSS': '', 'Responsive design': '' },
   'Backend and APIs': { 'Java': 'feat audit', 'Spring Boot': 'feat', 'GraphQL': 'graph', 'API integration': 'graph', 'REST APIs': '' },
   'Cloud and data': { 'PostgreSQL': 'feat', 'AWS Glue': 'audit', 'SQL': 'ieee', 'Amazon Aurora PostgreSQL': '', 'Amazon S3': '', 'AWS Lambda': '', 'AWS IAM': '' },
-  'Engineering': { 'Full-stack features': 'feat audit', 'Unit testing': 'fix', 'Production troubleshooting': 'fix', 'Security remediation': 'fix', 'Database optimisation': '', 'System design fundamentals': '' },
+  'Engineering': { 'Git': '', 'CI/CD': '', 'Full-stack features': 'feat audit', 'Unit testing': 'fix', 'Production troubleshooting': 'fix', 'Security remediation': 'fix', 'Database optimisation': '', 'System design fundamentals': '' },
   'AI and MCP': { 'Jira MCP integrations': 'ai', 'AI-assisted debugging': 'ai', 'Code generation and refactoring': 'ai', 'Test development': 'ai', 'AI-enabled workflow automation': '' },
   'UI/UX': { 'Design systems': 'feel', 'Wireframing': 'feel', 'Prototyping': 'feel', 'User-centred design': 'feel' },
 };
