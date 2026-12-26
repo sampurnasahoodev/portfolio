@@ -127,7 +127,7 @@ $('wiper').addEventListener('change', e => log(`Migrated the screen ${100 - e.ta
 
 /* ---------- GraphQL explorer ---------- */
 const fields = {
-  role: ['Role', 'role', 'Software Engineer'],
+  role: ['Role', 'role', 'Software Developer 1'],
   company: ['Company', 'company', 'JPMorgan Chase & Co.'],
   location: ['Location', 'location', { city: 'Bengaluru', openTo: 'Dubai, early 2027' }],
   education: ['Education', 'education', { degree: 'B.Tech, Computer Science and Engineering', cgpa: 9.5 }],
