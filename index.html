@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sampurna Sahoo</title>
+<meta name="claude:search" content="Interactive portfolio website of Sampurna Sahoo, a full-stack software engineer. Visitors turn a 3D software stack and send a request through it, wipe between an old and a new interface, build a GraphQL query, scatter 1,500 dots and trace each skill to where it was used. Sky blue, peach, aubergine and coral poster look. Also a personal site, online resume or CV.">
+<meta name="description" content="Sampurna Sahoo is a full-stack software engineer in Bengaluru working with React, TypeScript, Java and Spring Boot.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232c0a26' d='M16 14 30 21 16 28 2 21z'/%3E%3Cpath fill='%23ff8f70' d='M16 4 30 11 16 18 2 11z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<header class="nav">
+  <a class="me" href="#top">Sampurna Sahoo</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#project">Project</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <h1 id="name" aria-label="Sampurna Sahoo"><span aria-hidden="true">Sampurna</span> <span aria-hidden="true">Sahoo</span></h1>
+  <div class="intro">
+    <p class="lede">I’m a full-stack software engineer at JPMorgan Chase &amp; Co. in Bengaluru. I build features from the React screen down to the PostgreSQL row.</p>
+    <div class="actions">
+      <button id="send" class="btn">Send a request through</button>
+      <a class="btn line" href="#contact">Get in touch</a>
+    </div>
+    <div id="tabs" class="tabs" role="group" aria-label="Layers of the stack"></div>
+    <p id="layer" class="layer" aria-live="polite"></p>
+  </div>
+  <div class="stage" id="stage">
+    <div class="scene" id="scene" aria-hidden="true"></div>
+    <p class="hint">Drag to turn it. Pick a layer to pull it out.</p>
+  </div>
+</section>
+
+<section class="band work" id="work">
+  <div class="head">
+    <h2>What I do at JPMorgan Chase</h2>
+    <p>Software Engineer, Bengaluru. January 2025 to present. Enterprise financial-services applications, across frontend, backend and data.</p>
+  </div>
+
+  <article class="row">
+    <div>
+      <h3>Moved three applications from Angular to React</h3>
+      <p>I rebuilt the UI components in React and TypeScript and improved responsiveness, while the business-critical workflows stayed as they were.</p>
+      <p class="note">Drag across the screen to migrate it. Drawn for this page; not a real bank screen.</p>
+    </div>
+    <div class="wipe" id="wipe">
+      <div class="ui new" aria-hidden="true">
+        <div class="ubar"><b>Accounts</b><i></i></div>
+        <div class="cards"><span></span><span></span><span></span></div>
+        <div class="graph" id="graph"></div>
+      </div>
+      <div class="ui old" aria-hidden="true">
+        <div class="ubar"><b>Accounts : List View</b></div>
+        <div class="menu">File&ensp;Edit&ensp;Records&ensp;Reports&ensp;Help</div>
+        <div class="cells" id="cells"></div>
+      </div>
+      <div class="handle" aria-hidden="true"></div>
+      <span class="tag l">Angular</span><span class="tag r">React</span>
+      <input id="wiper" type="range" min="0" max="100" value="52" aria-label="Wipe between the Angular and React versions">
+    </div>
+  </article>
+
+  <article class="row flip">
+    <div>
+      <h3>Built an audit trail from screen to pipeline</h3>
+      <p>A React interface, Java services and AWS Glue jobs that capture, process and track change logs, so changes stay traceable in a regulated banking environment.</p>
+      <p class="note">This page keeps one too. Everything you try here is written to the log, and it never leaves your browser.</p>
+    </div>
+    <div class="audit">
+      <div class="abar"><b>Audit log for your visit</b><span id="count"></span></div>
+      <ol id="log"></ol>
+    </div>
+  </article>
+
+  <article class="row">
+    <div>
+      <h3>Built GraphQL APIs that answer in one query</h3>
+      <p>They consolidate data from multiple sources, which simplifies data access for frontend clients and backend integrations.</p>
+      <p class="note">Choose what you want to know about me and read the answer.</p>
+      <div class="picks" id="picks"></div>
+    </div>
+    <div class="gql">
+      <div><b>Query</b><pre id="query" tabindex="0"></pre></div>
+      <div><b>Response</b><pre id="reply" tabindex="0"></pre></div>
+    </div>
+  </article>
+
+  <div class="trio">
+    <article>
+      <h3>Security and reliability</h3>
+      <p>Contributed to fixing critical application security vulnerabilities, resolved production defects, and wrote or improved unit tests.</p>
+    </article>
+    <article>
+      <h3>AI in the engineering loop</h3>
+      <p>Contributed to a Jira MCP integration that searches, creates and updates tickets and summarises sprints. I also use AI tools to understand codebases, debug, test and refactor.</p>
+    </article>
+    <article>
+      <h3>Before that, design</h3>
+      <p>UI/UX Designer Intern at FeelPixel, August to October 2023. I wireframed and prototyped interfaces, then worked with developers to turn them into consistent components.</p>
+    </article>
+  </div>
+</section>
+
+<section class="band project" id="project">
+  <div class="head">
+    <h2>IEEE event registration platform</h2>
+    <p>I built and launched a web platform with custom data workflows that supported more than 1,500 participants. Made with React.js and SQL.</p>
+  </div>
+  <canvas id="dots" role="img" aria-label="1,500 dots, one for each participant, forming the number 1,500+"></canvas>
+  <div class="under"><p>One dot for each of the first 1,500 people. Move through the crowd.</p><button id="burst" class="btn pale">Scatter everyone</button></div>
+</section>
+
+<section class="band skills" id="skills">
+  <div class="head">
+    <h2>Skills, with receipts</h2>
+    <p>Pick any filled skill to see where I used it.</p>
+  </div>
+  <div class="split">
+    <div id="groups"></div>
+    <aside id="proof" aria-live="polite"></aside>
+  </div>
+</section>
+
+<section class="band edu" id="education">
+  <div>
+    <h2>SRM Institute of Science and Technology</h2>
+    <p class="big">9.5<small>/10 CGPA</small></p>
+    <p>B.Tech in Computer Science and Engineering, September 2021 to May 2025.</p>
+    <p>Vice Chairperson and Secretary of the IEEE Student Branch, SRM.</p>
+  </div>
+  <ol class="podium" aria-label="Competition results">
+    <li class="p2"><b>Aaruush UI/UX Designathon</b><span>Runner-up</span></li>
+    <li class="p1"><b>TechTrek Hackathon</b><span>Winner</span></li>
+    <li class="p3"><b>OSSOME Hacks</b><span>Third place</span></li>
+  </ol>
+</section>
+
+<section class="band contact" id="contact">
+  <h2>Let’s build something</h2>
+  <p>I’m in Bengaluru, and open to relocating to Dubai in early 2027.</p>
+  <a class="mail" href="mailto:sampurnaofficial2012@gmail.com">sampurnaofficial2012<wbr>@gmail.com</a>
+  <div class="actions">
+    <button id="copy" class="btn">Copy email</button>
+    <a class="btn line" href="https://www.linkedin.com/in/sampurna-sahoo-776bab1ab" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+</main>
+<footer class="band"><span>Sampurna Sahoo, Bengaluru</span><a href="#top">Back to top</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
